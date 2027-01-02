@@ -1,1 +1,6 @@
-{"versionCode": 50, "versionName": "1.31", "commit": "a7cc5630793a84ae4f96573ada997ca21ffab010", "sha256": "975f6d59e2761ff39a3317c351bc8232ebd98664520abfef2a4d31c46a8b97b5"}
+{
+  "versionCode": 51,
+  "versionName": "1.32",
+  "commit": "6e7ab3397baec4fdf716e0c10cf3d27b29d8fe77",
+  "sha256": "2f875ff792748b05e0ba6c6dd1d1a500a2cd7d538d5323c88e7eee7488742fa5"
+}
